@@ -1,0 +1,42 @@
+{
+  "model_path": "D:\\CV\\safety-monitoring-platform\\models\\yolo11n-baseline-best.pt",
+  "image_path": "D:\\CV\\safety-monitoring-platform\\demo_inputs\\external-construction-worker.jpg",
+  "device": "cpu",
+  "imgsz": 640,
+  "conf": 0.25,
+  "model_load_seconds": 0.09615459991618991,
+  "inference_seconds": 1.0135342000285164,
+  "total_detections": 2,
+  "class_counts": {
+    "no-vest": 1,
+    "person": 1
+  },
+  "detections": [
+    {
+      "class_id": 2,
+      "class_name": "no-vest",
+      "confidence": 0.27834996581077576,
+      "xyxy": [
+        2090.965576171875,
+        866.2884521484375,
+        3786.52392578125,
+        2355.441162109375
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "person",
+      "confidence": 0.2737671732902527,
+      "xyxy": [
+        1436.384033203125,
+        545.4522705078125,
+        4222.97412109375,
+        3387.546142578125
+      ]
+    }
+  ],
+  "outputs": {
+    "annotated_image": "D:\\CV\\safety-monitoring-platform\\outputs\\external-test\\external-construction-worker-pred.jpg",
+    "predictions_json": "D:\\CV\\safety-monitoring-platform\\outputs\\external-test\\predictions.json"
+  }
+}
