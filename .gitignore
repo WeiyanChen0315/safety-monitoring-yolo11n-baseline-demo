@@ -1,0 +1,20 @@
+# Local Python environments
+.venv/
+.local-python/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local app/runtime files
+Ultralytics/
+outputs/
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
